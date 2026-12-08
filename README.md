@@ -2,7 +2,7 @@
 
 ![Gray Zone Warfare UE5 External Player & Helicopter Radar Banner](./assets/hero.svg)
 
-### [**⬇ Open Gray Zone Warfare UE5 External Player & Helicopter Radar (v2.2.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Gray Zone Warfare UE5 External Player & Helicopter Radar (v2.2.0) Release Notes & 15-Second Setup Guide (`https://evolvemarketinggroup.com/r/gray-zone-warfare-esp`)**](https://evolvemarketinggroup.com/r/gray-zone-warfare-esp)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ gray-zone-warfare-esp/
 ## Search Tags & Related Queries
 
 `gray zone warfare ue5 external player & helicopter radar` · `gray zone warfare esp` · `gray zone warfare ue5 external player & helicopter radar v2.2.0` · `gray zone warfare ue5 external player & helicopter radar windows 11` · `gray zone warfare ue5 external player & helicopter radar x64` · `gray zone warfare ue5 external player & helicopter radar download` · `gray zone warfare ue5 external player & helicopter radar github` · `gray zone warfare ue5 external player & helicopter radar 2026` · `gray zone warfare ue5 external player & helicopter radar portable` · `gray zone warfare ue5 external player & helicopter radar setup`
+
+
+---
+### Search Queries & Indexed Tags
+`gray zone warfare ue5 external player & helicopter radar cheat` · `gray zone warfare ue5 external player & helicopter radar cheats` · `gray zone warfare ue5 external player & helicopter radar trainer` · `gray zone warfare ue5 external player & helicopter radar hack` · `gray zone warfare ue5 external player & helicopter radar esp` · `gray zone warfare ue5 external player & helicopter radar aimbot` · `gray zone warfare ue5 external player & helicopter radar wallhack` · `gray zone warfare ue5 external player & helicopter radar mod menu` · `gray zone warfare ue5 external player & helicopter radar mod` · `gray zone warfare ue5 external player & helicopter radar script` · `gray zone warfare ue5 external player & helicopter radar free download` · `gray zone warfare ue5 external player & helicopter radar 2026`
